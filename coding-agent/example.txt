@@ -1,0 +1,2 @@
+Hello from the coding agent!
+This is a test file you can use to try out the read_file tool.
